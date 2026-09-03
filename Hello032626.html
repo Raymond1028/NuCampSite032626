@@ -100,28 +100,33 @@
   </textarea>
   </form>
   <!--This first select cannot be submitted, it is not inside a form element-->
-  <label for="flavor">Choose a flavor:</label>
+  <form action="server-page.php" method="post">
+    <label for="flavor_1">Choose a flavor:</label>
 
-  <select id="flavor" name="flavor">
-    <option value="mint">Mint</option>
-    <option value="cherry">Cherry</option>
-    <option value="lime">Lime</option>
+    <select id="flavor_1" name="flavor">
+      <option value="mint">Mint</option>
+      <option value="cherry">Cherry</option>
+      <option value="lime">Lime</option>
 
-  </select>
+    </select>
+  </form>
   <form action="server-page.php" method="post">
 
-  <label for="flavor">Choose a flavor:</label>
+    <label for="flavor">Choose a flavor:</label>
 
-  <select id="flavor" name="flavor">
-    <option value="mint">Mint</option>
-    <option value="cherry">Cherry</option>
-    <option value="lime">Lime</option>
-  </select>
+    <select id="flavor" name="flavor">
+      <option value="mint">Mint</option>
+      <option value="cherry">Cherry</option>
+      <option value="lime">Lime</option>
+    </select>
 
-  <input type="submit" value="Submit">
-  <button type="submit">Submit</button>
+    <!-- I hace changed submit to button in both cases. Nowc when i click either button  they wont be submitted-->
+    <!---- <input type="submit" value="Submit">-->
+    <input type="button" value="Submit">
+    <!--<button type="submit">Submit</button>--->
+    <button type="button">Submit</button>
 
-</form>
+  </form>
 
 
   <form action="https://httpbin.org/post" method="post">
