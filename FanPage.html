@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ray_Bradbury</title>
+    <style>
+        body {
+            text-align: center;
+        }
+
+        .dropdowns {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .dropdowns label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        #books {
+            color: green;
+
+        }
+
+        #movies {
+            color: green;
+        }
+
+        #shorts {
+            color: green;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>Great Science Fiction</h1>
+    <h2>The Ray Bradbury Collection</h2>
+
+    <p>
+        Explore my favorite science fiction movies, books,
+        and short stories.
+    </p>
+    <img src="Nucampsite040626/images/rocket.png"
+     alt="Rocket ship among stars"
+     width="300">
+
+    <br>
+    <br>
+    <br>
+    <div class="dropdowns">
+
+        <div>
+            <label for="movies">Movies</label>
+            <select id="movies" name="movie">
+                <option value="" style=color:green;>Choose a movie</option>
+                <option value="glory">Glory</option>
+                <option value="jaws">Jaws</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="books">Books</label>
+            <select id="books" name="book" onchange="window.location.href = this.value">
+                <option value="" disabled selected>Choose a book</option>
+                <option value="https://www.gutenberg.org/ebooks/36 style=color: green;">
+                    The War of the Worlds
+                </option>
+            </select>
+            <!---- <a href="https://www.gutenberg.org/ebooks/36" style="color: green;">
+                The War of the Worlds
+            </a>-->
+        </div>
+
+        <div>
+            <label for="shorts">Short Stories</label>
+            <select id="shorts" name="short_story">
+                <option value="">Choose a short story</option>
+                <option value="the-lottery">The Lottery</option>
+                <option value="the-gift-of-the-magi">The Gift of the Magi</option>
+            </select>
+        </div>
+
+
+    </div>
+    <br>
+    <br>
+    <!--<img src="https://upload.wikimedia.org/wikipedia/commons/2/29/PerfectStrawberry.jpg" height="300" width="=300" />-->
+
+
+</body>
+
+</html>
